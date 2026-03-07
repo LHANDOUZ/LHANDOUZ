@@ -1,5 +1,5 @@
 # 💫 About Me:
-Mohammed Bouthhandoust<br>Full-Stack Developer from Morocco<br>Student at YouCode<br>Building web apps & learning every day.
+Full-Stack Developer from Morocco<br>Student at YouCode<br>Building web apps & learning every day
 
 
 ## 🌐 Socials:
